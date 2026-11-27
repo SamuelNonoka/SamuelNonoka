@@ -11,14 +11,12 @@
   🦄 <strong>Tecnologias:</strong> 
   
   <ul>
-    <li>AI | SDD | Hardness</li>
+    <li>AI | SDD | Hardness | MCP | Skills | Agents</li>
     <li>Javascript | Typescript</li>
-    <li>Vuejs | Nuxtjs | Angular | React</li>
-    <li>Nodejs | Nestjs</li>
-    <li>Laravel | PHP</li>
-    <li>Docker</li>
-    <li>AWS</li>
-    <li>DDD | Clean Architecture | Hexagonal Architecture</li>
+    <li>Vuejs | Nuxtjs | React | Next.js | Angular </li>
+    <li>Nodejs | Nestjs | Laravel | PHP</li>
+    <li>Docker | AWS</li>
+    <li>DDD | Clean Architecture | Hexagonal Architecture | MVVM | Atomic Design | Micro Frontend </li>
     <li>SOLID | Clean Code | POO | Design Patterns</li>
     <li>CI | CD</li>
   </ul>
