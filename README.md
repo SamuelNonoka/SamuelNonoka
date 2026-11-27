@@ -3,7 +3,19 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador iuriCode">
 
 <p align="left"> 
-  Olá, meu nome é Samuel. Sou engenheiro de software sênior com vasta experiência em desenvolvimento de softwares e aplicações para web, utilizando abordagens de frontend e backend.
+  Olá, meu nome é Samuel. Sou Engenheiro de Software Senior com mais de 9 anos de experiência em desenvolvimento de software, especializado na construção de aplicações web escaláveis, arquitetura Front-end e engenharia de software. Graduado em Sistemas de Informação e pós-graduado em Arquitetura de Software.
+</p>
+
+<p align="left">
+  Experiência com TypeScript, JavaScript, Vue.js, Nuxt.js, React e Next.js, além de atuação Full-stack com Node.js e PHP/Laravel.
+</p>
+
+<p align="left">
+  Experiência em liderança técnica, definição de arquiteturas, estruturação de equipes de desenvolvimento, implementação de Design Systems, mentoria e disseminação de boas práticas de engenharia.
+</p>
+
+<p align="left">
+  Atuação em empresas dos segmentos financeiro, loyalty, logística, e-commerce e CRM, contribuindo para a evolução de produtos, melhoria da qualidade de software e aumento da produtividade por meio da aplicação de Inteligência Artificial Generativa.
 </p>
 
 ## Sobre tecnologias
